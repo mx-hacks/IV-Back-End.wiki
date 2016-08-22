@@ -8,6 +8,7 @@
  * **email** (`validated`)
  * **company**
  * **message** (`optional`)
+
 **Sample response:**
 ```
 {
