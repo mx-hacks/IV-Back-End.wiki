@@ -22,3 +22,19 @@ Return a list of participating schools (new ones can be added using another endp
   }
 ]
 ```
+# Add school
+
+**Resource:** `/hackers/schools/`
+
+**Method:** `POST`
+
+**Arguments:**
+ * name
+
+**Sample response:**
+```
+{
+  "id": 10,
+  "name": "Instiruto Tecnológico de Monterrey"
+}
+```
