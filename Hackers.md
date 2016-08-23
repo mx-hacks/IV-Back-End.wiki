@@ -1,5 +1,4 @@
-# List of schools
-
+# Schools List
 Return a list of participating schools (new ones can be added using another endpoint).
 
 **Resource:** `/hackers/schools/`
