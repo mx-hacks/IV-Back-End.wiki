@@ -38,3 +38,41 @@ Return a list of participating schools (new ones can be added using another endp
   "name": "Instiruto Tecnológico de Monterrey"
 }
 ```
+# List school campus
+
+**Resource:** `/hackers/schools/:id/campus/`
+
+**Method:** `GET`
+
+**Sample response:**
+```
+[
+  {
+    "id": 1,
+    "name": "Campus Santa Fe",
+    "school": 1
+  },
+  {
+    "id": 5,
+    "name": "Campus Estado de México",
+    "school": 1
+  }
+]
+```
+# Add school campus
+
+**Resource:** `/hackers/schools/:id/campus/`
+
+**Method:** `POST`
+
+**Arguments:**
+ * name
+
+**Sample response:**
+```
+{
+  "id": 6,
+  "name": "Campus Monterrey",
+  "school": 1
+}
+```
