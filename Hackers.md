@@ -5,6 +5,8 @@ Return a list of participating schools (new ones can be added using another endp
 
 **Method:** `GET`
 
+**Search:** It's posible filter schools by name using the `search` parameter.
+
 **Sample response:**
 ```
 [
