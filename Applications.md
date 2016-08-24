@@ -43,7 +43,6 @@ User will submit a new application by entering it's email.
 
 # Add education info
 
-
 **Resource:** `/applications/:email/education/`
 
 **Method:** `PUT`
@@ -62,6 +61,24 @@ User will submit a new application by entering it's email.
 {
   "status": "ok",
   "message": "Education info updated.",
+  "hacker": HackerObject
+}
+```
+# Add goodies information
+
+**Resource:** `/applications/:email/goodies/`
+
+**Method:** `PUT`
+
+**Arguments:**
+* tshirt_size
+* dietary_restrictions `optional`
+
+**Sample response:**
+```
+{
+  "status": "ok",
+  "message": "Goodies info updated.",
   "hacker": HackerObject
 }
 ```
