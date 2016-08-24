@@ -19,8 +19,6 @@ User will submit a new application by entering it's email.
 ```
 # Add personal info
 
-This is part of the 2nd step.
-
 **Resource:** `/applications/:email/personal/`
 
 **Method:** `PUT`
@@ -39,6 +37,31 @@ This is part of the 2nd step.
 {
   "status": "ok",
   "message": "Personal info updated",
+  "hacker": HackerObject
+}
+```
+
+# Add education info
+
+
+**Resource:** `/applications/:email/education/`
+
+**Method:** `PUT`
+
+**Arguments:**
+* school
+* campus
+* school_join_year
+* school_identification
+* school_graduation_year
+* education_level
+* major
+
+**Sample response:**
+```
+{
+  "status": "ok",
+  "message": "Education info updated.",
   "hacker": HackerObject
 }
 ```
