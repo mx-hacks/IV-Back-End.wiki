@@ -76,3 +76,19 @@ Return a list of participating schools (new ones can be added using another endp
   "school": 1
 }
 ```
+# Education levels
+
+**Resource:** `/hackers/levels/`
+
+**Method:** `GET`
+
+**Sample response:**
+```
+[
+  "Secundaria",
+  "Preparatoria",
+  "Bachillerato",
+  "Maestría",
+  "Doctorado"
+]
+```
