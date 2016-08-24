@@ -133,3 +133,23 @@ Return a list of participating schools (new ones can be added using another endp
   "Doctorado"
 ]
 ```
+
+# T-Shirt sizes
+
+**Resource:** `/hackers/goodies/`
+
+**Method:** `GET`
+
+**Sample response:**
+```
+[
+  "Chica - Mujer",
+  "Mediana - Mujer",
+  "Grande - Mujer",
+  "Extra Grande - Mujer",
+  "Chica - Hombre",
+  "Mediana - Hombre",
+  "Grande - Hombre",
+  "Extra Grande - Hombre"
+]
+```
