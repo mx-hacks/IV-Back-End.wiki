@@ -1,31 +1,37 @@
 # Hacker Object
 ```
 {
-  "status": "ok",
-  "message": "New application in progress.",
-  "hacker": {
     "id": 5,
-    "first_name": "",
-    "last_name": "",
+    "first_name": "Pablo",
+    "last_name": "Trinidad",
     "email": "pablo@inventivehack.com",
-    "age": null,
-    "male": false,
+    "age": 19,
+    "male": true,
     "female": false,
-    "phone_number": "",
-    "school": null,
-    "campus": null,
-    "school_identification": "",
-    "education_level": "",
-    "major": "",
-    "school_join_year": 0,
-    "school_graduation_year": 0,
+    "phone_number": "+5215555555555",
+    "school": {
+      "id": 2,
+      "name": "UNAM - Universidad Nacional Autónoma de México"
+    },
+    "campus": {
+      "id": 3,
+      "school": {
+        "id": 2,
+        "name": "UNAM - Universidad Nacional Autónoma de México"
+      },
+      "name": "Facultad de Química.."
+    },
+    "school_identification": "2013090446",
+    "education_level": "Preparatoria",
+    "major": "Programación",
+    "school_join_year": 2012,
+    "school_graduation_year": 2015,
     "tshirt_size": "",
     "dietary_restrictions": "",
     "first_time_hacker": true,
     "first_time_event": true,
     "created": "2016-08-24T16:28:44.527273",
-    "modified": "2016-08-24T16:28:44.527297"
-  }
+    "modified": "2016-08-24T16:35:54.188238"
 }
 ```
 
