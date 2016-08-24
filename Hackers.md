@@ -1,3 +1,34 @@
+# Hacker Object
+```
+{
+  "status": "ok",
+  "message": "New application in progress.",
+  "hacker": {
+    "id": 5,
+    "first_name": "",
+    "last_name": "",
+    "email": "pablo@inventivehack.com",
+    "age": null,
+    "male": false,
+    "female": false,
+    "phone_number": "",
+    "school": null,
+    "campus": null,
+    "school_identification": "",
+    "education_level": "",
+    "major": "",
+    "school_join_year": 0,
+    "school_graduation_year": 0,
+    "tshirt_size": "",
+    "dietary_restrictions": "",
+    "first_time_hacker": true,
+    "first_time_event": true,
+    "created": "2016-08-24T16:28:44.527273",
+    "modified": "2016-08-24T16:28:44.527297"
+  }
+}
+```
+
 # Schools List
 Return a list of participating schools (new ones can be added using another endpoint).
 
