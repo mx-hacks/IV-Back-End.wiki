@@ -180,3 +180,19 @@ Return a list of participating schools (new ones can be added using another endp
   }
 ]
 ```
+# Add hackathon
+
+**Resource:** `/hackers/hackathons/`
+
+**Method:** `POST`
+
+**Arguments:**
+ * name
+
+**Sample response:**
+```
+{
+  "id": 1,
+  "name": "Hack MTY"
+}
+```
