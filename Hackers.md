@@ -1,37 +1,42 @@
 # Hacker Object
 ```
 {
-    "id": 5,
-    "first_name": "Pablo",
-    "last_name": "Trinidad",
-    "email": "pablo@inventivehack.com",
-    "age": 19,
-    "male": true,
-    "female": false,
-    "phone_number": "+5215555555555",
+  "id": 5,
+  "first_name": "Pablo",
+  "last_name": "Trinidad",
+  "email": "pablo@inventivehack.com",
+  "age": 19,
+  "male": true,
+  "female": false,
+  "phone_number": "+5215555555555",
+  "school": {
+    "id": 2,
+    "name": "UNAM - Universidad Nacional Autónoma de México"
+  },
+  "campus": {
+    "id": 3,
     "school": {
       "id": 2,
       "name": "UNAM - Universidad Nacional Autónoma de México"
     },
-    "campus": {
-      "id": 3,
-      "school": {
-        "id": 2,
-        "name": "UNAM - Universidad Nacional Autónoma de México"
-      },
-      "name": "Facultad de Química.."
-    },
-    "school_identification": "2013090446",
-    "education_level": "Preparatoria",
-    "major": "Programación",
-    "school_join_year": 2012,
-    "school_graduation_year": 2015,
-    "tshirt_size": "",
-    "dietary_restrictions": "",
-    "first_time_hacker": true,
-    "first_time_event": true,
-    "created": "2016-08-24T16:28:44.527273",
-    "modified": "2016-08-24T16:35:54.188238"
+    "name": "Facultad de Química.."
+  },
+  "school_identification": "2013090446",
+  "education_level": "Preparatoria",
+  "major": "Programación",
+  "school_join_year": 2012,
+  "school_graduation_year": 2015,
+  "tshirt_size": "Mediana - Hombre",
+  "dietary_restrictions": "No puedo comer comida",
+  "first_time_hacker": false,
+  "hackathons": [
+    "ATT Hack 2",
+    "Hackathon Centro Fox",
+    "Hackathon Campus Party 2016"
+  ],
+  "first_time_event": true,
+  "created": "2016-08-24T16:28:44.527273",
+  "modified": "2016-08-25T18:45:46.876791"
 }
 ```
 
