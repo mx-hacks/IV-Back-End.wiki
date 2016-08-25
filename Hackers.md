@@ -153,3 +153,29 @@ Return a list of participating schools (new ones can be added using another endp
   "Extra Grande - Hombre"
 ]
 ```
+
+# Events list
+
+**Resource:** `/hackers/events/`
+
+**Method:** `GET`
+
+```
+[
+  {
+    "id": 1,
+    "name": "MX Hacks",
+    "edition": 1
+  },
+  {
+    "id": 2,
+    "name": "MX Hacks",
+    "edition": 2
+  },
+  {
+    "id": 3,
+    "name": "MX Hacks",
+    "edition": 3
+  }
+]
+```
