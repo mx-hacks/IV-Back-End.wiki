@@ -82,3 +82,20 @@ User will submit a new application by entering it's email.
   "hacker": HackerObject
 }
 ```
+# First time hacker
+
+**Resource:** `/applications/:email/experience/`
+
+**Method:** `PUT`
+
+**Arguments:**
+* first_time_hacker `boolean`
+
+**Sample response:**
+```
+{
+  "status": "ok",
+  "message": "Experience info updated.",
+  "hacker": HackerObject
+}
+```
