@@ -34,9 +34,14 @@
     "Hackathon Centro Fox",
     "Hackathon Campus Party 2016"
   ],
+  "event_participations": [
+    "MX Hacks 1",
+    "MX Hacks 2",
+    "MX Hacks 3"
+  ]
   "first_time_event": true,
   "created": "2016-08-24T16:28:44.527273",
-  "modified": "2016-08-25T18:45:46.876791"
+  "modified": "2016-08-25T18:53:14.842744"
 }
 ```
 
