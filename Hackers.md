@@ -160,6 +160,7 @@ Return a list of participating schools (new ones can be added using another endp
 
 **Method:** `GET`
 
+**Sample response:**
 ```
 [
   {
