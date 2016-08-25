@@ -99,3 +99,28 @@ User will submit a new application by entering it's email.
   "hacker": HackerObject
 }
 ```
+
+# Past hackathons
+
+**Resource:** `/applications/:email/hackathons/`
+
+**Method:** `PUT`
+
+**Arguments:**
+* hackathons: a list of hackathons ids
+
+**Sample request:**
+```
+{
+    "hackathons": [3,4,5]
+}
+```
+
+**Sample response:**
+```
+{
+  "status": "ok",
+  "message": "Hackathons added to hacker experience.",
+  "hacker": HackerObject
+}
+```
