@@ -124,3 +124,27 @@ User will submit a new application by entering it's email.
   "hacker": HackerObject
 }
 ```
+# Past events (past versions of the current hack)
+
+**Resource:** `/applications/:email/events/`
+
+**Method:** `PUT`
+
+**Arguments:**
+* events: a list of events ids
+
+**Sample request:**
+```
+{
+    "events": [1,2,3]
+}
+```
+
+**Sample response:**
+```
+{
+  "status": "ok",
+  "message": "Events added to hacker experience.",
+  "hacker": HackerObject
+}
+```
