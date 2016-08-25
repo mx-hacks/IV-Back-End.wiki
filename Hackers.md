@@ -196,3 +196,36 @@ Return a list of participating schools (new ones can be added using another endp
   "name": "Hack MTY"
 }
 ```
+# Hackathons List
+
+**Resource:** `/hackers/hackathons/`
+
+**Method:** `GET`
+
+**Search:** It's posible filter hackathons by name using the `search` parameter.
+
+**Sample response:**
+```
+[
+  {
+    "id": 2,
+    "name": "ATT Hack"
+  },
+  {
+    "id": 3,
+    "name": "ATT Hack 2"
+  },
+  {
+    "id": 1,
+    "name": "Hack MTY"
+  },
+  {
+    "id": 5,
+    "name": "Hackathon Campus Party 2016"
+  },
+  {
+    "id": 4,
+    "name": "Hackathon Centro Fox"
+  }
+]
+```
