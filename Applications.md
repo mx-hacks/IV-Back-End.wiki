@@ -148,3 +148,18 @@ User will submit a new application by entering it's email.
   "hacker": HackerObject
 }
 ```
+# Finish application
+
+This action is irreversible (via the API) and will block all application endpoints to prevent changes
+
+**Resource:** `/applications/:email/finish/`
+
+**Method:** `PUT`
+
+**Sample response:**
+```
+{
+  "status": "ok",
+  "message": "Application finished successfully!.",
+  "hacker": HackerObject
+}
