@@ -31,6 +31,8 @@ User will submit a new application by entering it's email.
  * female `bool`
  * phone_number
  * email `validated`
+ * country
+ * state
 
 **Sample response:**
 ```
