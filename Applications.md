@@ -92,6 +92,7 @@ User will submit a new application by entering it's email.
 
 **Arguments:**
 * first_time_hacker `boolean`
+* currently_working `boolean`
 
 **Sample response:**
 ```
