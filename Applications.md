@@ -131,7 +131,7 @@ User will submit a new application by entering it's email.
 
 **Resource:** `/applications/:email/events/`
 
-**Method:** `PUT`
+**Method:** `POST`
 
 **Arguments:**
 * events: a list of events ids
