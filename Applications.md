@@ -166,6 +166,7 @@ This action is irreversible (via the API) and will block all application endpoin
   "message": "Application finished successfully!.",
   "hacker": HackerObject
 }
+```
 
 # Add promo code
 
