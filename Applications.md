@@ -139,7 +139,7 @@ User will submit a new application by entering it's email.
 **Sample request:**
 ```
 {
-    "events": [1,2,3]
+    "events": "1,2,3"
 }
 ```
 
