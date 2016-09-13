@@ -186,3 +186,23 @@ This action is irreversible (via the API) and will block all application endpoin
   "message": "Promo code added to application.",
   "hacker": HackerObject
 }
+
+# Experience
+
+
+**Resource:** `/applications/:email/experience/`
+
+**Method:** `PUT`
+
+**Arguments:**
+* first_time_hacker: boolean
+* currently_working: boolean
+
+
+**Sample response:**
+```
+{
+  "status": "ok",
+  "message": "Promo code added to application.",
+  "hacker": HackerObject
+}
